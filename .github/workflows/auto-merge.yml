@@ -34,7 +34,7 @@ jobs:
     if: >-
       (github.event.action != 'edited' || github.event.changes.base) &&
       contains(fromJSON('["4alvit","californiantiramisu","dependabot[bot]","renovate[bot]"]'), github.event.pull_request.user.login)
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/auto-merge.yml@3807731e436820adb0ea705d3e5d741012d60046 # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/auto-merge.yml@2b680c5f7d42780049ee38af90c0e955b6fe0f45 # main
     with:
       # This repository protects "check"; native mode requires a protected "CI gate".
       reviewed-merge: true
@@ -56,7 +56,7 @@ jobs:
     concurrency:
       group: automerge-reviewed-recovery-${{ github.repository }}
       cancel-in-progress: false
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/auto-merge.yml@3807731e436820adb0ea705d3e5d741012d60046 # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/auto-merge.yml@2b680c5f7d42780049ee38af90c0e955b6fe0f45 # main
     with:
       reviewed-merge: true
       allow-dependabot-actions-review: true
